@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education</title>
+</head>
+<body>
+    <style>
+        /*about */
+        *{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    background-color: antiquewhite;
+    margin: 40px 100px;
+    font-size: 1.5rem;
+    
+}
+
+#main2{
+    margin-top:80px;
+    padding:20px 70px ;
+    display: flex;
+    font-size: larger;
+    justify-content:space-between;
+    align-items: center;
+}
+#main2_image{
+    margin-top: 10px;
+    width:90%;
+    border-radius: 5px ;
+    border: 2px solid grey;
+    object-fit: cover;
+   height: 180px;
+}
+#main2_content{
+    color: rgb(1, 0, 0);
+    width: 70%;
+    padding-right:30px;
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap:10px;
+    align-items:start;
+
+}
+#topskills ,#education {
+    font-size: large;
+    font-weight: bold;
+    color: black;
+}
+#education p{
+   font-size:medium;
+   margin-top: 10px;
+   font-weight: lighter;
+}
+.main2_buttons button{
+    font-size: 0.8rem;
+    font-weight: 900;
+  text-transform:capitalize;
+    width: auto;
+    height: auto;
+    border: 2px solid black;
+    padding:8px 10px;
+   border-radius:100px;
+   color:rgb(4, 4, 172);
+
+}
+#projects{
+    margin-top:20vh;
+    padding-left: 50px;
+}
+#proj{
+    margin-top:2vh;
+     display: flex;
+    justify-content: space-between;
+    gap:30px;
+}
+#proj1_content{
+     width: 350px;
+    height: 350px;
+    padding:20px 20px ;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+    background-color: rgb(255, 255, 255);
+}
+.proj_image{
+    width: 350px;
+    height: 250px;
+    object-fit:cover;
+    border-radius: 10px 10px 0px 0px ;
+    
+}
+.proj1_button button{
+    margin-left: 10px;
+      font-size: 0.8rem;
+    font-weight: 600;
+  text-transform:capitalize;
+    width: auto;
+    height: auto;
+    padding:8px 10px;
+   border-radius:100px;
+   color:rgb(40, 40, 105);
+    
+}
+.proj1_down_button button{
+     margin-left: 10px;
+      font-size: 1rem; 
+    font-weight: bolder;
+    width: auto;
+    height: auto;
+    padding:8px 10px;
+   border-radius:10px;
+   color:rgb(40, 40, 105);
+}
+ .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 10px 20px;
+      background: #FFD930;
+      color: #333;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    </style>
+    <!--about-->
+    <section id="main2">
+       
+        <div id="main2_image_div">
+             <h2 id="main2_about">About </h2>
+              <img id="main2_image" src="natureimage.jpg">
+        </div>
+        <div id="main2_content">
+            <p>Hello — I’m a B.Tech student learning web development. I enjoy turning ideas into real websites. Right now I focus on HTML, CSS, and building responsive pages. I like to write clean code and learn DSA in parallel.</p>
+            <div id="topskills">top skills</div>
+            <div class="main2_buttons">
+                <button id="html">html</button>
+                <button id="css">css</button>
+                <button id="grid">grid</button>
+                <button id="flexbox">flexbox</button>
+                <button id="responsive">responsive</button>
+             </div>
+             <div id="education">Education
+                <p>B.Tech — IIIT Manipur (current)</p>
+                </div>
+        </div>
+    </section>
+    <!--projects-->
+    <section id="projects">
+        <h2 id="proj_heading">Projects</h2>
+        <section id="proj"> 
+        <div class="proj1">
+            <img class="proj_image" src="natureimage.jpg">
+            <div id="proj1_content">
+                <h2>Personal Portfolio (this page)</h2>
+                <p>Create a responsive one-page portfolio that shows your bio, projects and contact form.</p>
+                <div class="proj1_button">
+                    <button>Html</button>
+                    <button>Css</button>
+                    <button>Responsive</button>
+                </div>
+                <div class="proj1_down_button">
+                    <button>Live</button>
+                    <button>code</button>
+                </div>
+            </div>
+        </div>
+        <div class="proj2">
+             <img class="proj_image" src="natureimage.jpg">
+              <div id="proj1_content">
+                <h2>Restaurant Menu (practice)</h2>
+                <p>Build a responsive menu page with categories, prices and gallery images. Practice tables and grid images</p>
+                <div class="proj1_button">
+                    <button>Html</button>
+                    <button>Css Grid</button>
+                   
+                </div>
+                <div class="proj1_down_button">
+                    <button>Live</button>
+                    <button>code</button>
+                </div>
+            </div>
+        </div>
+        <div class="proj3">
+             <img class="proj_image" src="natureimage.jpg">
+              <div id="proj1_content">
+                <h2>Personal Portfolio (this page)</h2>
+                <p>Create a responsive one-page portfolio that shows your bio, projects and contact form.</p>
+                <div class="proj1_button">
+                    <button>Html</button>
+                    <button>Media Queries</button>
+                 
+                </div>
+                <div class="proj1_down_button">
+                    <button>Live</button>
+                    <button>code</button>
+                </div>
+            </div>
+        </div>
+        </section>
+         <a href="index.html" class="btn">Go to main Page ➡</a>
+    </section>
+
+    
+</body>
+</html>

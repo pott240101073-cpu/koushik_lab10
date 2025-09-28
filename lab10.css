@@ -1,0 +1,167 @@
+
+.navbar{
+    
+    background-color: rgb(16, 51, 51);
+    display: flex;
+    height: 3rem;
+    justify-content: space-between;
+    color: white;
+    font-size: 2rem;
+    padding: 10px 30px 10px;
+    align-items: center;
+
+}
+#name{
+    margin-left:100px ;
+}
+.remaining{
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    padding: 10px 50px 10px 30px;
+    gap: 20px;
+}
+.main1{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 2rem;
+    margin-top:50px ;
+
+}
+a{
+    font-size: 0.7rem;
+    color: white;
+}
+#main_content_hreo{
+    margin: 30px 150px 20px;
+    padding:20px;
+}
+
+.content{
+    color: rgb(26, 21, 21);
+    font-size: 2rem;
+    display:flex;
+     flex-direction: column; 
+    gap: 15px;
+    width:70%;
+}
+.buttons{
+    display: flex;
+   
+    gap: 5px;
+    color: rgb(20, 13, 72);
+}
+#hero_button1,#hero_button2{
+     font-size: 1.1rem;
+   color: white;
+    width: 130px;
+    height:40px;
+    background-color: rgb(31, 31, 143);
+    border-radius: 10px;
+}
+.image{
+    padding:50px 70px;
+   background-color: rgb(128, 235, 243);
+   border-radius: 10px;
+   display:flex;
+   width: 70%;
+   margin-top: 70px;
+   flex-direction: column; 
+   align-items: center;
+   gap: 1rem;
+
+   justify-content:space-evenly;
+}
+#portfolio_image{
+    height:150px;
+    border:1px solid rgb(35, 13, 55);
+    width: 150px;
+    object-fit: cover;
+    border-radius:50%;
+}
+.links{
+    display: flex;
+   align-items: center;
+   justify-content:space-between ;
+  
+   
+
+}
+.link_btn{
+    margin-top: 50px;
+    align-items: center;
+       font-size: 1rem;
+    font-weight: 900;
+   margin-left: 20px;
+  text-transform:capitalize;
+    width: auto;
+    background-color: rgb(38, 6, 222);
+    height: auto;
+    padding:18px 19px;
+   border-radius:999px;
+   color:rgb(209, 223, 235);
+}
+
+/* contact */
+#contacts_section{
+    margin: 50px 0px;
+      padding-left: 50px;
+}
+.contact{
+    font-weight:bolder;
+    font-size:x-large;
+ }
+ form{
+    display: grid;
+    gap:0.75rem;
+    max-width: 700px;
+}
+label{
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+input[type='text'],input[type='email'],textarea{
+    width: 100%;
+    padding: 0.7rem;
+    border-radius: 10px;
+    border: 2px solid rgb(214, 189, 189);
+    background-color: white;
+    font-size: 1rem;
+}
+textarea{
+    min-width:150px;
+    resize: vertical;
+
+}
+#last_button{
+    width: auto;
+  
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 9px;
+   font-weight: 700;
+    
+   color: white;
+   background-color: rgb(1, 125, 125);
+}
+@media (max-width: 700px) {
+  section{
+    flex-direction: column;
+  }
+  .main1 ,#main2 {
+    grid-template-columns: 1fr 320px;
+  }
+  #proj{
+    grid-template-columns: repeat(2 ,1fr);
+  }
+}*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    background-color: antiquewhite;
+}
